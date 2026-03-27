@@ -1,0 +1,8 @@
+﻿Rebuild started at 19:37...
+1>------ Rebuild All started: Project: Bank, Configuration: Debug Any CPU ------
+Restored C:\Users\enrcorjae\source\repos\Bank\BankTests\BankTests.csproj (in 39 ms).
+1>  Bank -> C:\Users\enrcorjae\source\repos\Bank\Bank\bin\Debug\Bank.exe
+2>------ Rebuild All started: Project: BankTests, Configuration: Debug Any CPU ------
+2>BankTests -> C:\Users\enrcorjae\source\repos\Bank\BankTests\bin\Debug\net8.0\BankTests.dll
+========== Rebuild All: 2 succeeded, 0 failed, 0 skipped ==========
+========== Rebuild completed at 19:37 and took 01,322 seconds ==========
